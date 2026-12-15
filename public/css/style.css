@@ -1,0 +1,329 @@
+:root {
+    color-scheme: light;
+    --agro-dark: #1b4332;
+    --agro-primary: #2d6a4f;
+    --agro-light: #e9f3ee;
+    --coffee-accent: #8c5a3c;
+    --coffee-soft: #f5ece6;
+    --bg-page: #f5f7f4;
+    --border-soft: #dfe6e1;
+}
+
+body {
+    background-color: var(--bg-page);
+    color: #1f2923;
+    min-height: 100vh;
+}
+
+/* Barra superior institucional */
+.navbar-agro {
+    background: linear-gradient(135deg, var(--agro-dark) 0%, var(--agro-primary) 100%);
+    color: #ffffff;
+}
+
+.navbar-agro h1 {
+    color: #ffffff;
+}
+
+.navbar-agro small {
+    color: rgba(255, 255, 255, 0.88);
+}
+
+.brand-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    background-color: rgba(255, 255, 255, 0.16);
+    color: #ffffff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+}
+
+.stat-pill {
+    background-color: rgba(255, 255, 255, 0.15);
+    color: #ffffff;
+    padding: 0.35rem 0.85rem;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+.section-title {
+    color: var(--agro-dark);
+}
+
+/* Botones IsiAgro */
+.btn-agro {
+    background-color: var(--agro-primary);
+    color: #ffffff;
+    border: 1px solid var(--agro-primary);
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.btn-agro:hover {
+    background-color: var(--agro-dark);
+    border-color: var(--agro-dark);
+    color: #ffffff;
+}
+
+.btn-agro-outline {
+    background-color: #ffffff;
+    color: var(--agro-primary);
+    border: 1px solid var(--agro-primary);
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.btn-agro-outline:hover {
+    background-color: var(--agro-light);
+    color: var(--agro-dark);
+}
+
+.btn-danger-soft {
+    background-color: #fef2f2;
+    color: #b91c1c;
+    border: 1px solid #fecaca;
+}
+
+.btn-danger-soft:hover {
+    background-color: #dc2626;
+    border-color: #dc2626;
+    color: #ffffff;
+}
+
+/* Contenedor y Tarjetas de Fincas */
+.fincas-panel {
+    width: 100%;
+    background-color: #f5f7f4;
+    border: 1.5px solid #ced4da;
+    border-radius: 14px;
+    padding: 1.5rem;
+}
+
+.empty-fincas-text {
+    padding: 3.5rem 1rem;
+    text-align: center;
+    color: #6c757d;
+    font-size: 1rem;
+}
+
+.card-finca {
+    border: 1px solid var(--border-soft);
+    border-radius: 16px;
+    background-color: #ffffff;
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-finca:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 28px rgba(27, 67, 50, 0.12);
+}
+
+.card-finca-media {
+    position: relative;
+    height: 155px;
+    overflow: hidden;
+    background-color: var(--agro-dark);
+}
+
+.card-finca-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.35s ease;
+}
+
+.card-finca:hover .card-finca-img {
+    transform: scale(1.05);
+}
+
+.card-finca-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(15, 28, 21, 0.38) 0%, rgba(15, 28, 21, 0.05) 55%, rgba(15, 28, 21, 0.45) 100%);
+    padding: 0.75rem 0.9rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.badge-ubicacion-img {
+    background-color: rgba(255, 255, 255, 0.93);
+    color: var(--agro-dark);
+    padding: 0.28rem 0.7rem;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+.badge-lotes-img {
+    background-color: rgba(27, 67, 50, 0.9);
+    color: #ffffff;
+    padding: 0.28rem 0.68rem;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.lotes-back-row {
+    margin-top: 0.5rem;
+    margin-bottom: 1.75rem;
+}
+
+.lotes-header-row {
+    margin-bottom: 2rem;
+}
+
+.link-volver {
+    display: inline-flex;
+    align-items: center;
+    color: var(--agro-primary);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.92rem;
+}
+
+.link-volver:hover {
+    color: var(--agro-dark);
+    text-decoration: underline;
+}
+
+/* Etiquetas / Badges */
+.badge-caldas {
+    background-color: var(--coffee-soft);
+    color: var(--coffee-accent);
+    padding: 0.25rem 0.7rem;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 600;
+}
+
+.badge-lotes-count {
+    background-color: var(--agro-light);
+    color: var(--agro-dark);
+    padding: 0.28rem 0.65rem;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.badge-etapa {
+    padding: 0.28rem 0.65rem;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 600;
+}
+
+.etapa-produccion {
+    background-color: #dcfce7;
+    color: #166534;
+}
+
+.etapa-crecimiento {
+    background-color: #dbeafe;
+    color: #1e40af;
+}
+
+.etapa-zoca {
+    background-color: #fef3c7;
+    color: #92400e;
+}
+
+/* Tabla limpia para Lotes */
+.card-table-lotes {
+    border: 1px solid var(--border-soft);
+    border-radius: 14px;
+    background-color: #ffffff;
+    overflow: hidden;
+}
+
+.table-agro thead th {
+    background-color: #f0f4f1;
+    color: var(--agro-dark);
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    border-bottom: 1px solid var(--border-soft);
+    padding: 0.85rem 1rem;
+}
+
+.table-agro tbody td {
+    padding: 0.85rem 1rem;
+    vertical-align: middle;
+}
+
+.chem-pill {
+    display: inline-block;
+    background-color: #f8faf9;
+    border: 1px solid var(--border-soft);
+    border-radius: 6px;
+    padding: 0.15rem 0.45rem;
+    font-size: 0.8rem;
+    margin: 0.1rem;
+}
+
+/* Diálogos nativos Bootstrap 6 */
+dialog.dialog {
+    border: 1px solid var(--border-soft);
+    border-radius: 16px;
+    padding: 0;
+    width: min(94vw, 500px);
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.18);
+}
+
+dialog.dialog.dialog-lg {
+    width: min(95vw, 840px);
+}
+
+dialog.dialog::backdrop {
+    background: rgba(15, 28, 21, 0.45);
+    backdrop-filter: blur(2px);
+}
+
+.dialog-header {
+    padding: 1.1rem 1.4rem;
+    border-bottom: 1px solid var(--border-soft);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #fafcfb;
+}
+
+.dialog-body {
+    padding: 1.35rem 1.4rem;
+    max-height: 72vh;
+    overflow-y: auto;
+}
+
+.dialog-footer {
+    padding: 0.95rem 1.4rem;
+    border-top: 1px solid var(--border-soft);
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.6rem;
+    background-color: #fafcfb;
+}
+
+.form-block-title {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--agro-dark);
+    padding-bottom: 0.45rem;
+    margin-bottom: 0.85rem;
+    border-bottom: 2px solid var(--agro-light);
+}
+
+/* Estado vacío */
+.empty-state {
+    background-color: #ffffff;
+    border: 1px dashed #bfd0c5;
+    border-radius: 14px;
+    padding: 3rem 1.5rem;
+    text-align: center;
+}
